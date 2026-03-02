@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap");
+
+@theme {
+  --color-gold-500: hsl(31, 77%, 52%);
+  --color-cyan-800: hsl(184, 100%, 22%);
+  --color-green-950: hsl(179, 100%, 13%);
+  --color-very-light-gray: hsl(0, 0%, 95%);
+  --color-neutral-white: hsla(0, 0%, 100%, 0.75);
+
+  --font-lexend: "Lexend Deca", sans-serif;
+  --font-shoulders: "Big Shoulders", sans-serif;
+}
